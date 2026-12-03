@@ -1,0 +1,11 @@
+{
+  "rule": "maximum of the leave-one-out baseline health indices",
+  "threshold": 168.8007120318009,
+  "baseline_run_of_max": 26,
+  "mean": 98.64537909899524,
+  "median": 94.54526361239292,
+  "std": 20.968651733996474,
+  "n_components": 41,
+  "n_features": 164,
+  "variance_kept": 0.9
+}

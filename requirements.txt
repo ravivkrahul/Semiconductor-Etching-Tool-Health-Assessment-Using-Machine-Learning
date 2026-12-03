@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+xlrd          # reads the ground-truth .xls
+openpyxl      # scripts/06_hi_examples.py (Excel workbook)
+Pillow

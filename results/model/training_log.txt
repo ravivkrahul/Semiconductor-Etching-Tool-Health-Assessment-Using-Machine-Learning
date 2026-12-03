@@ -1,0 +1,6 @@
+baseline runs            : 75 (25, 25, 25 per etcher)
+features                 : 164
+PCA components (>= 90%): 41  (cumulative share 0.902)
+leave-one-out fits       : 75, components per fit 41-41
+baseline HI              : mean 98.6, median 94.5, max 168.8, runs above 200: 0
+threshold                : maximum = 168.8 (baseline run 26)

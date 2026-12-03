@@ -1,0 +1,3 @@
+,predicted healthy,predicted faulty
+actual healthy,27,0
+actual faulty,0,21

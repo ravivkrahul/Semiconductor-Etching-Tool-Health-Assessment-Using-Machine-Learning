@@ -1,0 +1,49 @@
+etcher,run,label,fault_name,file_name
+1,1,0,Baseline,l2910.txm
+1,2,1,TCP +50,l2915.txm
+1,3,0,Baseline,l2911.txm
+1,4,1,Cl2 -5,l2939.txm
+1,5,0,Baseline,l2901.txm
+1,6,0,Baseline,l2934.txm
+1,7,1,Pr +3,l2918.txm
+1,8,0,Baseline,l2929.txm
+1,9,1,Pr -2,l2938.txm
+1,10,0,Baseline,l2943.txm
+1,11,1,BCl3 +5,l2937.txm
+1,12,1,RF +10,l2917.txm
+1,13,0,Baseline,l2920.txm
+1,14,1,TCP +10,l2936.txm
+1,15,0,Baseline,l2942.txm
+1,16,1,He Chuck,l2940.txm
+1,17,1,RF -12,l2916.txm
+1,18,0,Baseline,l2928.txm
+2,1,1,Pr +2,l3142.txm
+2,2,0,Baseline,l3107.txm
+2,3,0,Baseline,l3136.txm
+2,4,1,TCP +30,l3120.txm
+2,5,0,Baseline,l3128.txm
+2,6,1,RF +8,l3122.txm
+2,7,1,Cl2 +5,l3121.txm
+2,8,0,Baseline,l3132.txm
+2,9,0,Baseline,l3137.txm
+2,10,0,Baseline,l3105.txm
+2,11,1,BCl3 -5,l3141.txm
+2,12,0,Baseline,l3127.txm
+2,13,0,Baseline,l3119.txm
+2,14,0,Baseline,l3111.txm
+2,15,1,TCP -20,l3143.txm
+3,1,0,Baseline,l3325.txm
+3,2,1,Cl2 -10,l3319.txm
+3,3,1,TCP +20,l3341.txm
+3,4,0,Baseline,l3310.txm
+3,5,0,Baseline,l3321.txm
+3,6,1,Pr +1,l3340.txm
+3,7,0,Baseline,l3307.txm
+3,8,0,Baseline,l3334.txm
+3,9,1,BCl3 +10,l3339.txm
+3,10,0,Baseline,l3316.txm
+3,11,0,Baseline,l3338.txm
+3,12,1,RF -12,l3320.txm
+3,13,1,TCP -15,l3318.txm
+3,14,0,Baseline,l3314.txm
+3,15,0,Baseline,l3333.txm

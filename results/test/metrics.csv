@@ -1,0 +1,2 @@
+threshold,accuracy,precision,recall,f1,TP,TN,FP,FN,highest_healthy,lowest_faulty,ratio_lowest_faulty_to_highest_healthy
+168.8007120318009,1.0,1.0,1.0,1.0,21,27,0,0,162.59395357191227,173.8916903549766,1.0694843598723833
