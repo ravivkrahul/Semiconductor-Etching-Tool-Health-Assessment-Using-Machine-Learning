@@ -40,8 +40,7 @@ Semiconductor-Etching-Tool-Health-Assessment-Using-Machine-Learning/
 │   ├── 02_sensor_screening.py
 │   ├── 03_extract_features.py
 │   ├── 04_train.py            training (see docs/TRAINING.md)
-│   ├── 05_test.py             testing with the saved model only
-│   └── 06_hi_examples.py      Excel workbook: full HI calculation of two baseline runs (live formulas)
+│   └── 05_test.py             testing with the saved model only
 ├── figures/                   one script per figure  →  figures/png/  (see figures/README.md)
 ├── results/
 │   ├── features/              sensor std table, feature matrices, dropped features
@@ -69,4 +68,4 @@ Scripts can be started from any folder. A full run takes about two minutes
 ## References
 * Wise et al. (1999), *J. Chemometrics* 13, 379–396 – PCA and the Q statistic on this LAM 9600 data.
 * Jackson & Mudholkar (1979), *Technometrics* 21(3), 341–349 – the Q statistic (our health index).
-* Jolliffe (2002), *Principal Component Analysis*, 2nd ed., Springer.
+

@@ -7,6 +7,6 @@
 | `03_extract_features.py` | data/csv | results/features/{baseline,test}_features.csv, dropped_constant_features.csv |
 | `04_train.py` | baseline runs only | results/model/* (normalisation, PCA, leave-one-out HI, threshold) |
 | `05_test.py` | results/model/*, test features, labels | results/test/* (predictions, metrics, confusion matrix) |
-| `06_hi_examples.py` | baseline runs | results/model/HI_examples.xlsx – the HI calculation of runs 26 and 71 with live formulas |
+
 
 `_path.py` only adds `../src` to the import path. All settings are in `../src/config.py`.

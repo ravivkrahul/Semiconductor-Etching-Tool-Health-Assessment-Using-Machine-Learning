@@ -65,6 +65,3 @@ Each test run is normalised with its etcher's stored 25-run μ, σ, projected wi
 runs) and m, rebuilt, and its HI compared with 168.8. HI > threshold → faulty. Only the CSV files in `results/model/`
 are used. Result: 48 / 48 correct (highest healthy 162.6, lowest faulty 173.9).
 
-## 8. Worked example
-`scripts/06_hi_examples.py` writes `results/model/HI_examples.xlsx`: the whole calculation for baseline runs 26
-(HI 168.8, the threshold) and 71 (HI 113.2) with live Excel formulas – z, the 41 scores, the rebuild, e and e².
